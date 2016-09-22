@@ -1,0 +1,28 @@
+= Ur FAQ =
+[http://www.impredicative.com/ur/faq.html official FAQ]
+(Or maybe: What you also might want to know ..)
+
+== urweb sometimes emits unfortunate error messages: ==
+
+Example:
+<pre>
+fun main () =
+return <xml>
+  <head> <title>Hello world!!</title> </head>
+  <body>  (* << this is line 4 *)
+    <h1>My tests</h1>
+    <a link={hello()}></a>
+  </body>
+</xml>
+
+and fun hello () =  (* << remove "fun" here *)
+</pre>
+
+<pre>
+main.ur:4 Begin tag <body> and end tag </a> don't match.
+</pre>
+
+= How well does Ur scale (compilation time)? =
+Some benchmarks Marc Weber did indicate that you might
+run into trouble for very large applications.
+So consider running your own tests. However you can split ur projects into pieces keeping compilation time low - so this may not be a real issue.
