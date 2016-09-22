@@ -1,0 +1,32 @@
+=== Official resources ===
+* [http://www.impredicative.com/ur/ Project web site]
+* [http://www.impredicative.com/ur/demo/ Official demo]
+* [http://www.impredicative.com/ur/manual.pdf Official manual]
+* [http://www.impredicative.com/pipermail/ur/ Mailing list archives]
+* [[Contributing to this wiki]]
+
+=== Ur/Web ===
+* [[Ur FAQ|Ur FAQ]]
+* [[Ur Performance Comparisons|Performance Comparisons]]
+* [[Comparison tables]]
+* [[Companies supporting the urweb language]]
+* [[Won't fix]]
+* [[Compiler contributions procedure]]
+
+=== Code Samples ===
+* [[Ur Rosetta Stone|Rosetta Stone]] - currently lists rough translations between certain functions from the Ur/Web standard library and functions from the Haskell platform. Designed to aid understanding, rather than to be rigorous!
+* [[Best practices]]
+* [[Code Samples]]
+* [[Impredicativity in Ur/Web]]
+* [[Ur C FFI Example|C FFI Example]]
+* [[Pitfalls - things which can go wrong]]
+* [[Expressing subrecord constraints]]
+
+=== Development ===
+* [[Libraries and FFI bindings]]
+* [[Ur-based Projects]]
+
+=== Tools ===
+* [http://github.com/MarcWeber/vim-addon-urweb  Minimal Vim support]
+* [https://github.com/grwlf/urxml Vim-compattible XML formatter]
+* [https://github.com/grwlf/cake3 Makefile generator supporting Ur/Web projects (in Haskell)]
