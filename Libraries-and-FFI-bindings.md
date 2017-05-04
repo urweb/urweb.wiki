@@ -51,6 +51,9 @@ https://github.com/grwlf/urweb-captcha
 
 Wrapper for the [CAPTCHA](http://brokestream.com/captcha.html) library
 
+### urweb-regex
+https://github.com/bbarenblat/urweb-regex (regular expression library)
+
 ## Others
 
 ### urweb-monad-pack
@@ -92,3 +95,11 @@ A split list implementation of a [double ended queue](https://en.wikipedia.org/w
 https://github.com/griba2001/urweb-pairing-heap
 
 A [pairing heap](https://en.wikipedia.org/wiki/Pairing_heap) implementation of a [priority queue](https://en.wikipedia.org/wiki/Priority_queue)
+
+### urweb-storage
+
+https://github.com/ashalkhakov/urweb-storage (support for in-browser local storage)
+
+### urweb-misc
+
+https://github.com/ashalkhakov/urweb-misc (miscellaneous code)
