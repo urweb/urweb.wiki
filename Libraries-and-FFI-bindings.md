@@ -100,6 +100,10 @@ A [pairing heap](https://en.wikipedia.org/wiki/Pairing_heap) implementation of a
 
 https://github.com/ashalkhakov/urweb-storage (support for in-browser local storage)
 
+### urweb-uuid
+
+https://github.com/ashalkhakov/urweb-uuid (support for UUID datatype in Ur/Web)
+
 ### urweb-misc
 
 https://github.com/ashalkhakov/urweb-misc (miscellaneous code)
